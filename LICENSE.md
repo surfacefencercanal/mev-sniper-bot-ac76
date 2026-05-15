@@ -1,4 +1,4 @@
-# 
+# best MEV sniper bot | honeypot-detection + blockchain-scanning offers the most advanced MEV sniper bot, with honeypot-detection and blockchain-scanning. Ideal for professional MEV
 
 
 
